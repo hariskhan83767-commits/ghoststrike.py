@@ -1,0 +1,2 @@
+# ghoststrike.py
+cyber project
